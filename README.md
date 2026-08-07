@@ -77,8 +77,8 @@ I'm yisibell, a frond-end engineer ❤❤❤!
 - A **Nuxt(2)** module to persist vuex state with cookie: [nuxt-persiststate-with-cookie](https://github.com/yisibell/nuxt-persiststate-with-cookie) ![](https://img.shields.io/github/stars/yisibell/nuxt-persiststate-with-cookie?style=social)
 - A **Nuxt(2)** module for using svg sprite icon: [nuxt-symbol-icons](https://github.com/yisibell/nuxt-symbol-icons) ![](https://img.shields.io/github/stars/yisibell/nuxt-symbol-icons?style=social)
 - A **Nuxt(3)** module for generate image sprite icon via `spritesmith`: [nuxt-spritesmith](https://github.com/yisibell/nuxt-spritesmith) ![](https://img.shields.io/github/stars/yisibell/nuxt-spritesmith?style=social)
-- A **Nuxt(3)** Automatic font metric fallback for Nuxt. Powered by `fontaine` + `capsize`: [nuxt-font-fallback](https://github.com/yisibell/nuxt-font-fallback) ![](https://img.shields.io/github/stars/yisibell/nuxt-font-fallback?style=social)
-- A **Nuxt(3)** Opinionated preload & prefetch optimization for Nuxt 3. Strips excessive resource hints from your build manifest and intelligently re-injects CSS preload hints at runtime — improving LCP and FCP: [nuxt-preload-pruner](https://github.com/yisibell/nuxt-preload-pruner) ![](https://img.shields.io/github/stars/yisibell/nuxt-preload-pruner?style=social)
+- A **Nuxt(3)** module for Automatic font metric fallback . Powered by `fontaine` + `capsize`: [nuxt-font-fallback](https://github.com/yisibell/nuxt-font-fallback) ![](https://img.shields.io/github/stars/yisibell/nuxt-font-fallback?style=social)
+- Opinionated preload & prefetch optimization for **Nuxt 3**. Strips excessive resource hints from your build manifest and intelligently re-injects CSS preload hints at runtime — improving LCP and FCP: [nuxt-preload-pruner](https://github.com/yisibell/nuxt-preload-pruner) ![](https://img.shields.io/github/stars/yisibell/nuxt-preload-pruner?style=social)
 - A **Nuxt(3)** module for mobile console devtools via `eruda`: [nuxt-eruda](https://github.com/yisibell/nuxt-eruda) ![](https://img.shields.io/github/stars/yisibell/nuxt-eruda?style=social)
 
 ### H3 event handler
