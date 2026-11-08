@@ -24,9 +24,10 @@ I'm yisibell, a frond-end engineer ❤❤❤!
 ![](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) 
 ![](https://img.shields.io/badge/Next-20232A?style=for-the-badge&logo=next.js&logoColor=61DAFB) 
 ![](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) 
-![](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![](https://img.shields.io/badge/Go-0175C2?style=for-the-badge&logo=go&logoColor=white)
 
 
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=yisibell&theme=flat&column=-1&margin-w=10&title=Stars,MultiLanguage,Issues,Followers,Commits,Repositories" /></p>
+
+
 
 
